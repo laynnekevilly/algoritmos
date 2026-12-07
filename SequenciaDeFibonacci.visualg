@@ -1,0 +1,18 @@
+algoritmo "SequenciaDeFibonacci"
+
+var
+  c, P1, P2, P3, P4: inteiro
+
+inicio
+  P1 <- 0
+escreval(P1)
+  P2 <- 0
+  P3 <- 1
+  escreval(P3)
+  para c de 0 ate 10 faca
+       P4 <- P2 + P3
+       escreval(P4)
+       P2 <- P3
+       P3 <- P4
+  fimpara
+fimalgoritmo
