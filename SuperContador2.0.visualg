@@ -1,0 +1,39 @@
+algoritmo "SuperContador2.0"
+
+var
+  n, i, s, m, nul, sp, d: inteiro
+
+inicio
+  s <- 0
+  nul <- 0
+  sp <- 0
+  d <- 0
+
+  para i de 1 ate 5 faca
+    escreval("Digite o ", i, "° valor")
+    leia(n)
+
+    s <- s + n
+
+    se n mod 5 = 0 entao
+      d <- d + 1
+    fimse
+
+    se n = 0 entao
+      nul <- nul + 1
+    fimse
+
+    se n mod 2 = 0 entao
+      sp <- sp + n
+    fimse
+  fimpara
+
+  m <- s / 5
+
+  escreval("A soma dos valores é: ", s)
+  escreval("A média entre os valores é: ", m)
+  escreval("Valores nulos: ", nul)
+  escreval("A soma dos valores pares é: ", sp)
+  escreval("Quantidade de valores divisíveis por 5: ", d)
+
+fimalgoritmo
