@@ -1,0 +1,40 @@
+algoritmo "ReservarEspaçoNoCinema"
+
+var
+  cade: vetor[1..10] de caractere
+  i, opcao: inteiro
+  continuar: caractere
+
+inicio
+
+  para i de 1 ate 10 faca 
+  cade[i] <- "livre" 
+  escreva(" [B", i, "] ")
+  fimpara
+  
+  repita
+  
+  escreval("Escolha a cadeira: ")
+
+  leia(opcao)
+
+  se cade[opcao] = "livre" entao
+    cade[opcao] <- "---"
+  senao
+    escreval("ERRO! Espaço já ocupado.")
+  fimse
+  
+  para i de 1 ate 10 faca
+  se cade[i] = "---" entao
+    escreva("[---]")
+  senao
+    escreva("[B", i, "]")
+  fimse
+  fimpara
+  
+  escreval("")
+  escreval("Quer continuar? [s/n]")
+  leia(continuar)
+
+  ate continuar = "n"
+fimalgoritmo
