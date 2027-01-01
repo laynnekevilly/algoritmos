@@ -1,0 +1,62 @@
+algoritmo "CorrigindoProvasVetores"
+  
+var
+  aluno: vetor[1..3] de caractere
+  q: vetor[1..5] de caractere
+  resp: vetor [1..5] de caractere
+  nota: vetor [1..3] de inteiro
+  i, j, totq: inteiro
+  media: real
+
+
+inicio
+  escreval("--------------------------------")
+  escreval("      Cadastro de Gabarito      ")
+  escreval("--------------------------------")
+  para i de 1 ate 5 faca 
+  escreval("Questão ", i, ":")
+    leia(q[i])
+  fimpara
+
+  limpatela
+ 
+  escreval("--------------------------------")
+  escreval("      ALUNO           NOTA      ")
+  escreval("--------------------------------")
+
+
+  escreval()
+  escreval("RESPOSTAS DADAS")
+
+  para i de 1 ate 3 faca
+    escreval("Nome do aluno:  ")
+    leia(aluno[i])
+
+    totq <- 0
+    para j de 1 ate 5 faca
+      escreval("Questão ", j, ":")
+      leia(resp[j]) 
+      se (q[j] = resp[j]) entao
+      totq <- totq + 1
+      fimse
+    fimpara
+    
+    nota[i] <- totq
+
+  fimpara
+
+  media <- (nota[1] + nota[2] + nota[3])/3
+
+ limpatela
+ escreval("----------------------------")
+ escreval("      NOTAS FINAIS          ")
+ escreval("----------------------------")
+
+ para i de 1 ate 3 faca
+  escreval("Aluno(a) ", aluno[i]:20, ": ", nota[i]:5)
+ fimpara
+
+ escreval("Média da Turma: ", media:5:2)
+ 
+fimalgoritmo
+
