@@ -1,0 +1,24 @@
+algoritmo "ValorPar"
+
+var
+  val: vetor [1..7] de inteiro
+  i, totpar: inteiro
+
+inicio
+
+  totpar <- 0 
+  para i de 1 ate 7 faca
+    escreval("Digite o ", i, "° valor: ")
+    leia(val[i])
+  fimpara
+  
+  limpatela
+  para i de 1 ate 7 faca 
+    se (val[i] mod 2 = 0) entao
+      totpar <- totpar + 1 
+      escreval("O valor PAR está na posição ", i)
+    fimse
+  fimpara
+
+  escreval("Total de números pares: ", totpar)
+fimalgoritmo
